@@ -1,8 +1,15 @@
-function TaskList(){
+import TaskItem from './TaskItem';
+
+function TaskList({tasks}){
+    if(tasks.length === 0){
+        return<p>No tasks yet. Add one above!</p>;
+    }
+
     return(
         <ul>
-            <li>Sample Task 1</li>
-            <li>Sample Task 2</li>
+            {tasks.map((task)=>(
+                <TaskItem key={task.id} task={task}/>
+            ))}
         </ul>
     );
 }

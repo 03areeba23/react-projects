@@ -1,7 +1,7 @@
-function TaskItem(){
+function TaskItem({task}){
     return(
         <li>
-            A single task goes here
+            {task.text}
         </li>
     );
 }
